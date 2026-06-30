@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contextual Research Assistant (Mini-RAG)</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>📚 Contextual Research Assistant</h1>
+
+        <h3>Upload PDF</h3>
+
+        <input type="file" id="pdfFile">
+
+        <button onclick="uploadPDF()">Upload</button>
+
+        <hr>
+
+        <h3>Ask a Question</h3>
+
+        <textarea
+            id="question"
+            rows="5"
+            placeholder="Ask something about the uploaded PDF..."
+        ></textarea>
+
+        <br><br>
+
+        <button onclick="askQuestion()">Ask AI</button>
+
+        <hr>
+
+        <h3>Answer</h3>
+
+        <div id="answer"></div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+    margin:40px;
+}
+
+.container{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    width:700px;
+    margin:auto;
+}
+
+textarea{
+    width:100%;
+}
+
+button{
+    padding:10px 20px;
+    cursor:pointer;
+}
+
+#answer{
+    background:#eee;
+    padding:15px;
+    border-radius:8px;
+}
